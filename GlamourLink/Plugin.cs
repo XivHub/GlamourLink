@@ -33,7 +33,7 @@ public sealed class Plugin : IDalamudPlugin
 
     public static LibraryStore Library { get; private set; } = null!;
 
-    /// <summary>Shared across every XIV Hub plugin; see XivHubPluginKit/UI/THEME.md.</summary>
+    /// <summary>Shared across every XivHub plugin; see XivHubPluginKit/UI/THEME.md.</summary>
     public static HubThemeConfigService ThemeConfig { get; private set; } = null!;
 
     private static DevTelemetry? _telemetry;

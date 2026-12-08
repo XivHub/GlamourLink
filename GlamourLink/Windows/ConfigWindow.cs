@@ -160,7 +160,7 @@ public sealed class ConfigWindow : Window
     private static void DrawAppearanceSection()
     {
         ImGui.Text("Appearance");
-        HubText.Faint("Shared with every XIV Hub plugin.");
+        HubText.Faint("Shared with every XivHub plugin.");
         ImGui.Spacing();
         HubThemeEditor.Draw(Plugin.ThemeConfig);
     }
